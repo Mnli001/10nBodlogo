@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="480" prefWidth="720" stylesheets="@style.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.Controller">
+
+    <children>
+        <VBox alignment="CENTER" spacing="22" AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0" AnchorPane.topAnchor="0">
+
+            <VBox alignment="CENTER" prefHeight="154.0" prefWidth="651.0" spacing="8" style="-fx-background-color: #0ff0bd; -fx-background-radius: 20;">
+                <Label styleClass="problem-code" text="RGB7021">
+               <font>
+                  <Font size="23.0" />
+               </font>
+               <opaqueInsets>
+                  <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+               </opaqueInsets></Label>
+                <Label styleClass="title" text="Параллелепипед">
+               <font>
+                  <Font size="23.0" />
+               </font>
+               <opaqueInsets>
+                  <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+               </opaqueInsets></Label>
+                <Label prefHeight="68.0" prefWidth="556.0" styleClass="subtitle" text="Нэг оройтой нийлсэн 3 талын талбайг оруулаад бүх 12 ирмэгийн нийлбэрийг олно." textAlignment="CENTER" wrapText="true">
+               <font>
+                  <Font size="23.0" />
+               </font>
+               <opaqueInsets>
+                  <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+               </opaqueInsets></Label>
+            <opaqueInsets>
+               <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+            </opaqueInsets>
+            </VBox>
+
+            <VBox maxWidth="500" spacing="18" styleClass="card">
+                <Label styleClass="section-title" text="Оролт" />
+
+                <GridPane hgap="14" vgap="14">
+                    <columnConstraints>
+                        <ColumnConstraints percentWidth="35" />
+                        <ColumnConstraints percentWidth="65" />
+                    </columnConstraints>
+
+                    <Label styleClass="field-label" text="Талбай 1:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                    <TextField fx:id="txtA" promptText="Жишээ: 4" styleClass="input-field" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                    <Label styleClass="field-label" text="Талбай 2:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                    <TextField fx:id="txtB" promptText="Жишээ: 6" styleClass="input-field" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                    <Label styleClass="field-label" text="Талбай 3:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                    <TextField fx:id="txtC" promptText="Жишээ: 6" styleClass="input-field" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+               <rowConstraints>
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints />
+               </rowConstraints>
+                </GridPane>
+
+                <HBox alignment="CENTER" spacing="12">
+                    <Button onAction="#onCalculateClick" styleClass="main-button" text="Бодох" />
+                </HBox>
+
+                <VBox alignment="CENTER" spacing="6" styleClass="result-box">
+                    <Label styleClass="result-title" text="Хариу" />
+                    <Label fx:id="lblResult" styleClass="result-value" text="-" />
+                </VBox>
+            </VBox>
+
+        </VBox>
+    </children>
+</AnchorPane>
